@@ -1,6 +1,13 @@
-Welcome to the JXwilliamJi wiki!
-欢迎访问Jshow的Github~同时也欢迎访问我的[个人博客](https://www.jshowboy.com)
+# 欢迎访问Jshow的Github Wiki~
 
-- Hexo搭建:TODO
+同时也欢迎访问我的[个人博客](https://www.jshowboy.com)。
 
-- 生活感悟
+以下是当前Github的导航页：
+
+* Hexo搭建:TODO
+
+* 生活感悟
+
+* 123
+
+* 123
